@@ -2,7 +2,7 @@
 Sistema de Notificação Escolar via SMS
 
 
-#1. Introdução
+## 1. Introdução
 #1.1 Objetivo
 
 Este documento descreve a arquitetura do Sistema de Notificação Escolar via SMS, detalhando sua estrutura, componentes, organização tecnológica e decisões arquiteturais adotadas.
@@ -21,7 +21,7 @@ Gerar relatórios administrativos;
 
 Controlar níveis de acesso dos usuários.
 
-#2. Visão Geral da Arquitetura
+## 2. Visão Geral da Arquitetura
 
 O sistema adotará uma arquitetura baseada em camadas (Layered Architecture), composta por:
 
@@ -33,7 +33,7 @@ Camada de Dados
 
  Serviço Externo de SMS
 
-#3. Modelo Arquitetural
+## 3. Modelo Arquitetural
 3.1 Arquitetura em Camadas
   Camada de Apresentação (Frontend)
 
@@ -113,7 +113,7 @@ Zenvia
 
 API de operadora
 
-#4. Diagrama Conceitual da Arquitetura
+## 4. Diagrama Conceitual da Arquitetura
 
 Fluxo simplificado:
 
@@ -129,7 +129,7 @@ Serviço de SMS
 ↓
 Responsável recebe mensagem
 
-#5. Componentes Principais
+## 5. Componentes Principais
 5.1 Módulo de Cadastro
 
 Cadastro de alunos
@@ -170,7 +170,7 @@ Níveis de permissão
 
 Controle de acesso
 
-#6. Requisitos Arquiteturais
+## 6. Requisitos Arquiteturais
 
 Sistema web acessível via navegador;
 
@@ -182,7 +182,7 @@ Separação entre interface e lógica;
 
 Armazenamento seguro de dados.
 
-#7. Requisitos de Segurança
+## 7. Requisitos de Segurança
 
 Autenticação obrigatória;
 
@@ -192,7 +192,7 @@ Controle de acesso por perfil (Professor, Gestor, Diretor);
 
 Proteção de dados conforme LGPD.
 
-#8. Decisões Arquiteturais
+## 8. Decisões Arquiteturais
 
 Uso de arquitetura em camadas para facilitar manutenção;
 
@@ -202,7 +202,7 @@ Centralização de dados em banco relacional;
 
 Estrutura modular para futuras expansões.
 
-#9. Escalabilidade
+## 9. Escalabilidade
 
 O sistema poderá evoluir para:
 
@@ -214,7 +214,7 @@ Integração com sistema de notas;
 
 Painel para responsáveis acompanharem em tempo real.
 
-#10. Conclusão
+## 10. Conclusão
 
 A arquitetura proposta garante:
 
