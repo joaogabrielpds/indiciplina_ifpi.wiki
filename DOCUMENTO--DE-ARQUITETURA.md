@@ -35,7 +35,7 @@ Serviço Externo de SMS
 
 #3. Modelo Arquitetural
 3.1 Arquitetura em Camadas
-🔹 Camada de Apresentação (Frontend)
+  Camada de Apresentação (Frontend)
 
 Responsável por:
 
@@ -55,7 +55,7 @@ Framework web (ex: React ou Vue)
 
 Ou aplicação web simples com PHP
 
-🔹 Camada de Aplicação (Backend)
+ Camada de Aplicação (Backend)
 
 Responsável por:
 
@@ -79,7 +79,7 @@ Java (Spring)
 
 PHP
 
-🔹 Camada de Dados
+ Camada de Dados
 
 Responsável por:
 
@@ -97,7 +97,7 @@ MySQL
 
 PostgreSQL
 
-🔹 Serviço Externo de SMS
+  Serviço Externo de SMS
 
 Responsável por:
 
