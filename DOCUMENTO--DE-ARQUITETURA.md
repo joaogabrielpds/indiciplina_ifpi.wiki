@@ -1,5 +1,7 @@
  DOCUMENTO DE ARQUITETURA DE SOFTWARE
 Sistema de Notificação Escolar via SMS
+
+
 #1. Introdução
 #1.1 Objetivo
 
