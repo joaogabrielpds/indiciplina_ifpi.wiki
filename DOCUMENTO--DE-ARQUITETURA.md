@@ -31,7 +31,7 @@ Camada de Aplicação (Lógica de Negócio)
 
 Camada de Dados
 
-Serviço Externo de SMS
+ Serviço Externo de SMS
 
 #3. Modelo Arquitetural
 3.1 Arquitetura em Camadas
